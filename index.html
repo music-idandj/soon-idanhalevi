@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Idan Halevi – אתר בבנייה</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    @keyframes neonGlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .neon-name {
+      font-size: 3rem;
+      font-weight: bold;
+      background: linear-gradient(270deg, #00ffff, #ff00ff, #ff9900, #00ffff);
+      background-size: 800% 800%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: neonGlow 8s ease infinite;
+      text-shadow: 0 0 20px rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="neon-name">IDAN HALEVI</h1>
+    <p class="subtitle">Pro DJ | AI Artist | Music Producer</p>
+    <p class="coming-soon">אתר חדש בבנייה – חוויית חתונה מתקדמת ומרגשת נבנית ממש עכשיו</p>
+    <a class="whatsapp-btn" href="https://wa.me/972546396322" target="_blank" rel="noopener">
+      עידן זמין עכשיו בוואטסאפ
+    </a>
+    <footer>
+      <p class="accessibility">אתר זה נמצא כעת בבנייה. אנו פועלים להנגיש אותו בהתאם להנחיות ולהבטיח חוויית שימוש נוחה לכלל המשתמשים.
+      אם נתקלתם בבעיה, תוכלו לפנות אלינו בוואטסאפ ונשמח לסייע.</p>
+    </footer>
+  </div>
+</body>
+</html>
